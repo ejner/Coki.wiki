@@ -1,0 +1,1 @@
+Versión actual de Coki: 1.0.0-beta.5
